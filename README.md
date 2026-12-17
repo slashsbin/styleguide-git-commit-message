@@ -119,23 +119,43 @@ If these rules and/or using emojis is an [overkill](/../../issues/21) for your p
 | :books: | `:books:` | when writing **docs** |
 | :bug: | `:bug:` | when reporting a **bug**, with [`@FIXME`](https://github.com/slashsbin/styleguide-todo-grammar#bug-report)Comment Tag |
 | :ambulance: | `:ambulance:` | when fixing a **bug** |
+| :adhesive_bandage: | `:adhesive_bandage:` | when applying a **simple fix** for a non-critical issue |
+| :rotating_light: | `:rotating_light:` | when fixing **compiler**/**linter** warnings |
 | :penguin: | `:penguin:` | when fixing something on **Linux** |
 | :apple: | `:apple:` | when fixing something on **Mac OS** |
 | :checkered_flag: | `:checkered_flag:` | when fixing something on **Windows** |
 | :fire: | `:fire:` | when **removing code** or files, _maybe_ with `@CHANGED` Comment Tag |
+| :coffin: | `:coffin:` | when removing **dead code** |
+| :wastebasket: | `:wastebasket:` | when **deprecating** code that needs to be cleaned up |
 | :tractor: | `:tractor:` | when **change file structure**. Usually together with :art: |
+| :truck: | `:truck:` | when **moving** or **renaming** resources (files, paths, routes) |
+| :building_construction: | `:building_construction:` | when making **architectural** changes |
 | :hammer: | `:hammer:` | when **refactoring** code |
 | :umbrella: | `:umbrella:` | when adding **tests** |
 | :microscope: | `:microscope:` | when adding **code coverage** |
+| :white_check_mark: | `:white_check_mark:` | when adding, updating, or passing **tests** |
+| :test_tube: | `:test_tube:` | when adding a **failing test** |
+| :clown_face: | `:clown_face:` | when **mocking** things |
+| :camera_flash: | `:camera_flash:` | when adding or updating **snapshots** |
+| :goal_net: | `:goal_net:` | when **catching errors** |
 | :green_heart: | `:green_heart:` | when fixing the **CI** build |
+| :construction_worker: | `:construction_worker:` | when adding or updating the **CI** build system |
 | :lock: | `:lock:` | when dealing with **security** |
+| :closed_lock_with_key: | `:closed_lock_with_key:` | when adding or updating **secrets** |
+| :passport_control: | `:passport_control:` | when working on code related to **authorization**, roles and permissions |
 | :arrow_up: | `:arrow_up:` | when upgrading **dependencies** |
 | :arrow_down: | `:arrow_down:` | when downgrading **dependencies** |
+| :heavy_plus_sign: | `:heavy_plus_sign:` | when adding a **dependency** |
+| :heavy_minus_sign: | `:heavy_minus_sign:` | when removing a **dependency** |
+| :pushpin: | `:pushpin:` | when **pinning** dependencies to specific versions |
 | :fast_forward: | `:fast_forward:` | when **forward-porting features** from an older version/branch |
 | :rewind: | `:rewind:` | when **backporting features** from a newer version/branch |
 | :shirt: | `:shirt:` | when removing **linter**/strict/deprecation warnings |
 | :lipstick: | `:lipstick:` | when improving **UI**/Cosmetic |
+| :dizzy: | `:dizzy:` | when adding or updating **animations** and transitions |
 | :wheelchair: | `:wheelchair:` | when improving **accessibility** |
+| :children_crossing: | `:children_crossing:` | when improving **user experience**/usability |
+| :iphone: | `:iphone:` | when working on **responsive design** |
 | :globe_with_meridians: | `:globe_with_meridians:` | when dealing with **globalization**/internationalization/i18n/g11n |
 | :construction: | `:construction:` | **WIP**(Work In Progress) Commits, _maybe_ with `@REVIEW` Comment Tag |
 | :gem: | `:gem:` | New **Release** |
@@ -144,18 +164,42 @@ If these rules and/or using emojis is an [overkill](/../../issues/21) for your p
 | :bookmark: | `:bookmark:` | Version **Tags** |
 | :tada: | `:tada:` | **Initial** Commit |
 | :speaker: | `:speaker:` | when Adding **Logging** |
+| :loud_sound: | `:loud_sound:` | when adding or updating **logs** |
 | :mute: | `:mute:` | when Reducing **Logging** |
 | :sparkles: | `:sparkles:` | when introducing **New** Features |
+| :necktie: | `:necktie:` | when adding or updating **business logic** |
+| :safety_vest: | `:safety_vest:` | when working on code related to **validation** |
+| :triangular_flag_on_post: | `:triangular_flag_on_post:` | when adding, updating, or removing **feature flags** |
 | :zap: | `:zap:` | when introducing **Backward-InCompatible** Features, _maybe_ with `@CHANGED` Comment Tag |
+| :t-rex: | `:t-rex:` | when adding **backwards compatibility** |
+| :alien: | `:alien:` | when updating code due to **external API** changes |
 | :bulb: | `:bulb:` | New **Idea**, with `@IDEA` Comment Tag |
 | :snowflake: | `:snowflake:` | changing **Configuration**, Usually together with :penguin: or :ribbon: or :rocket: |
+| :wrench: | `:wrench:` | when adding or updating **configuration** files |
 | :ribbon: | `:ribbon:` | Customer requested application **Customization**, with `@HACK` Comment Tag |
 | :rocket: | `:rocket:` | Anything related to Deployments/**DevOps** |
+| :airplane: | `:airplane:` | when improving **offline** support |
+| :chart_with_upwards_trend: | `:chart_with_upwards_trend:` | when adding or updating **analytics** or tracking code |
+| :bricks: | `:bricks:` | **Infrastructure** related changes |
+| :money_with_wings: | `:money_with_wings:` | when adding **sponsorships** or money related infrastructure |
+| :technologist: | `:technologist:` | when improving **developer experience** |
+| :thread: | `:thread:` | when adding or updating code related to **concurrency** |
+| :stethoscope: | `:stethoscope:` | when adding or updating **healthcheck** |
 | :elephant: | `:elephant:` | **PostgreSQL** Database specific (Migrations, Scripts, Extensions, ...)  |
 | :dolphin: | `:dolphin:` | **MySQL** Database specific (Migrations, Scripts, Extensions, ...) |
 | :leaves: | `:leaves:` | **MongoDB** Database specific (Migrations, Scripts, Extensions, ...) |
 | :bank: | `:bank:` | **Generic Database** specific (Migrations, Scripts, Extensions, ...) |
+| :card_file_box: | `:card_file_box:` | when performing **database** related changes |
+| :seedling: | `:seedling:` | when adding or updating **seed files** |
 | :whale: | `:whale:` | **Docker** Configuration |
+| :package: | `:package:` | when adding or updating **compiled files** or packages |
+| :label: | `:label:` | when adding or updating **types** |
+| :mag: | `:mag:` | when improving **SEO** |
+| :speech_balloon: | `:speech_balloon:` | when adding or updating **text** and literals |
+| :monocle_face: | `:monocle_face:` | when **data exploration**/inspection |
+| :alembic: | `:alembic:` | when performing **experiments** |
+| :see_no_evil: | `:see_no_evil:` | when adding or updating a **.gitignore** file |
+| :busts_in_silhouette: | `:busts_in_silhouette:` | when adding or updating **contributor**(s) |
 | :handshake: | `:handshake:` | when **Merge files** |
 | :cherries: | `:cherries:` | when Commit Arise from one or more [**Cherry-Pick**](https://git-scm.com/docs/git-cherry-pick) Commit(s) |
 
